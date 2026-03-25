@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sencia — Dine In, Cafe & Bakery · Indore</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-text">Sencia</span>
+      <span class="logo-sub">Café & Bakery</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#reserve">Reserve</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-cta" onclick="document.getElementById('reserve').scrollIntoView({behavior:'smooth'})">Book a Table</button>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" onclick="closeMobile()">About</a></li>
+      <li><a href="#menu" onclick="closeMobile()">Menu</a></li>
+      <li><a href="#gallery" onclick="closeMobile()">Gallery</a></li>
+      <li><a href="#reserve" onclick="closeMobile()">Reserve</a></li>
+      <li><a href="#contact" onclick="closeMobile()">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=1800&q=80" alt="Cafe ambiance" class="hero-img" id="heroImg" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal">Vijay Nagar, Indore</p>
+      <h1 class="hero-title reveal">
+        <span class="italic">Where</span> Every<br/>
+        Moment is a<br/>
+        <span class="italic golden">Memory</span>
+      </h1>
+      <p class="hero-tagline reveal">Dine In · Café · Bakery · All-You-Can-Eat</p>
+      <div class="hero-actions reveal">
+        <button class="btn-primary" onclick="document.getElementById('reserve').scrollIntoView({behavior:'smooth'})">Reserve a Table</button>
+        <button class="btn-ghost" onclick="document.getElementById('menu').scrollIntoView({behavior:'smooth'})">Explore Menu</button>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num">4.2★</span><span class="stat-label">Rating</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num">112+</span><span class="stat-label">Reviews</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num">₹200</span><span class="stat-label">Avg/person</span></div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-section">
+    <div class="marquee-track">
+      <span>Dine In</span><span class="dot">·</span>
+      <span>All You Can Eat</span><span class="dot">·</span>
+      <span>Pure Veg</span><span class="dot">·</span>
+      <span>Bakery</span><span class="dot">·</span>
+      <span>Birthday Celebrations</span><span class="dot">·</span>
+      <span>Café</span><span class="dot">·</span>
+      <span>Dine In</span><span class="dot">·</span>
+      <span>All You Can Eat</span><span class="dot">·</span>
+      <span>Pure Veg</span><span class="dot">·</span>
+      <span>Bakery</span><span class="dot">·</span>
+      <span>Birthday Celebrations</span><span class="dot">·</span>
+      <span>Café</span><span class="dot">·</span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about-grid">
+      <div class="about-images">
+        <div class="about-img-main reveal-left">
+          <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=800&q=80" alt="Cafe interior" />
+        </div>
+        <div class="about-img-secondary reveal-left" style="animation-delay:0.2s">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&q=80" alt="Coffee" />
+          <div class="about-badge">
+            <span>Open Until</span>
+            <strong>11:30 PM</strong>
+          </div>
+        </div>
+      </div>
+      <div class="about-text reveal-right">
+        <span class="section-label">Our Story</span>
+        <h2>A Space to <span class="italic">Savor,</span><br/>Share & Celebrate</h2>
+        <p>Nestled in the heart of Vijay Nagar, Sencia is more than a café — it's a destination. Whether you're celebrating a birthday, catching up with family, or simply treating yourself to a quiet afternoon, we craft every experience with warmth and care.</p>
+        <p>From our all-you-can-eat spreads to artisan bakery delights and freshly brewed coffees, every dish is made to delight. 100% vegetarian. 100% memorable.</p>
+        <div class="about-features">
+          <div class="feature">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=80&q=80" alt="Veg" class="feature-icon-img" />
+            <div>
+              <strong>Pure Vegetarian</strong>
+              <span>Thoughtfully crafted veg menu</span>
+            </div>
+          </div>
+          <div class="feature">
+            <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=80&q=80" alt="Birthday" class="feature-icon-img" />
+            <div>
+              <strong>Birthday Celebrations</strong>
+              <span>Special packages for your big day</span>
+            </div>
+          </div>
+          <div class="feature">
+            <img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=80&q=80" alt="AYCE" class="feature-icon-img" />
+            <div>
+              <strong>All You Can Eat</strong>
+              <span>Unlimited indulgence, one price</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU HIGHLIGHTS -->
+  <section class="menu-section" id="menu">
+    <div class="section-header reveal">
+      <span class="section-label">Our Offerings</span>
+      <h2>Crafted with <span class="italic golden">Passion</span></h2>
+    </div>
+    <div class="menu-tabs reveal">
+      <button class="tab-btn active" data-tab="cafe">Café</button>
+      <button class="tab-btn" data-tab="dine">Dine In</button>
+      <button class="tab-btn" data-tab="bakery">Bakery</button>
+    </div>
+    <div class="menu-grid" id="menuGrid">
+      <!-- Cafe items -->
+      <div class="menu-card tab-cafe reveal">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=500&q=80" alt="Coffee" />
+        </div>
+        <div class="menu-card-body">
+          <span class="menu-tag">Bestseller</span>
+          <h3>Signature Coffee</h3>
+          <p>Rich espresso blends crafted to perfection, served hot or cold.</p>
+          <span class="menu-price">₹120 onwards</span>
+        </div>
+      </div>
+      <div class="menu-card tab-cafe reveal">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1579954115545-a95591f28bfc?w=500&q=80" alt="Waffle" />
+        </div>
+        <div class="menu-card-body">
+          <span class="menu-tag">Fan Favourite</span>
+          <h3>Belgian Waffles</h3>
+          <p>Golden, crispy waffles topped with fresh cream and seasonal fruits.</p>
+          <span class="menu-price">₹180 onwards</span>
+        </div>
+      </div>
+      <div class="menu-card tab-cafe reveal">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=500&q=80" alt="Shake" />
+        </div>
+        <div class="menu-card-body">
+          <h3>Artisan Shakes</h3>
+          <p>Thick, creamy milkshakes in flavours that keep you coming back.</p>
+          <span class="menu-price">₹150 onwards</span>
+        </div>
+      </div>
+      <!-- Dine items -->
+      <div class="menu-card tab-dine hidden reveal">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=500&q=80" alt="Thali" />
+        </div>
+        <div class="menu-card-body">
+          <span class="menu-tag">Must Try</span>
+          <h3>Jain Thali</h3>
+          <p>Paneer sabzi, veg sabzi, dal fry, jeera rice & 4 rotis — a complete meal.</p>
+          <span class="menu-price">₹249 onwards</span>
+        </div>
+      </div>
+      <div class="menu-card tab-dine hidden reveal">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?w=500&q=80" alt="Dal Makhani" />
+        </div>
+        <div class="menu-card-body">
+          <span class="menu-tag">Comfort Food</span>
+          <h3>Dal Makhani</h3>
+          <p>Slow-cooked black lentils in rich, buttery tomato gravy.</p>
+          <span class="menu-price">₹189</span>
+        </div>
+      </div>
+      <div class="menu-card tab-dine hidden reveal">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1546549032-9571cd6b27df?w=500&q=80" alt="Paneer" />
+        </div>
+        <div class="menu-card-body">
+          <h3>Paneer Special</h3>
+          <p>Indulgent paneer preparations made fresh daily with local ingredients.</p>
+          <span class="menu-price">₹220 onwards</span>
+        </div>
+      </div>
+      <!-- Bakery items -->
+      <div class="menu-card tab-bakery hidden reveal">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=500&q=80" alt="Pastry" />
+        </div>
+        <div class="menu-card-body">
+          <span class="menu-tag">Fresh Daily</span>
+          <h3>Signature Pastries</h3>
+          <p>Buttery, flaky pastries baked fresh every morning in-house.</p>
+          <span class="menu-price">₹80 onwards</span>
+        </div>
+      </div>
+      <div class="menu-card tab-bakery hidden reveal">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=500&q=80" alt="Cake" />
+        </div>
+        <div class="menu-card-body">
+          <span class="menu-tag">Celebration</span>
+          <h3>Custom Cakes</h3>
+          <p>Handcrafted celebration cakes for every occasion — birthdays & beyond.</p>
+          <span class="menu-price">₹600 onwards</span>
+        </div>
+      </div>
+      <div class="menu-card tab-bakery hidden reveal">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?w=500&q=80" alt="Cookies" />
+        </div>
+        <div class="menu-card-body">
+          <h3>Artisan Cookies</h3>
+          <p>Crispy on the outside, chewy on the inside — classic flavours done right.</p>
+          <span class="menu-price">₹60 onwards</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery-section" id="gallery">
+    <div class="section-header reveal">
+      <span class="section-label">Atmosphere</span>
+      <h2>Taste the <span class="italic golden">Experience</span></h2>
+    </div>
+    <div class="gallery-mosaic">
+      <div class="g-item g-tall reveal">
+        <img src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?w=700&q=80" alt="Cafe interior" />
+        <div class="g-overlay"><span>Our Ambiance</span></div>
+      </div>
+      <div class="g-item reveal">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=700&q=80" alt="Interior" />
+        <div class="g-overlay"><span>Cozy Seating</span></div>
+      </div>
+      <div class="g-item reveal">
+        <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=700&q=80" alt="Food" />
+        <div class="g-overlay"><span>Fresh Bakes</span></div>
+      </div>
+      <div class="g-item g-wide reveal">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900&q=80" alt="Fine dining" />
+        <div class="g-overlay"><span>Fine Dining</span></div>
+      </div>
+      <div class="g-item reveal">
+        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=700&q=80" alt="Birthday" />
+        <div class="g-overlay"><span>Celebrations</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESERVE -->
+  <section class="reserve-section" id="reserve">
+    <div class="reserve-bg">
+      <img src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?w=1600&q=80" alt="Reserve" />
+      <div class="reserve-overlay"></div>
+    </div>
+    <div class="reserve-content reveal">
+      <span class="section-label light">Reservations</span>
+      <h2>Reserve Your <span class="italic">Table</span></h2>
+      <p>Available via multiple platforms. Click your preferred option below.</p>
+      <div class="reserve-platforms">
+        <a href="https://www.zomato.com/indore/sencia-dine-in-cafe-vijay-nagar" target="_blank" class="platform-btn zomato">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/7/75/Zomato_logo.png" alt="Zomato" />
+          <span>Book on Zomato</span>
+        </a>
+        <a href="https://www.eazydiner.com/indore/sencia-cafe-vijay-nagar-indore-698684" target="_blank" class="platform-btn eazydiner">
+          <span class="platform-icon">E</span>
+          <span>EazyDiner</span>
+        </a>
+        <a href="https://www.swiggy.com/restaurants/sencia-dine-in-and-cafe-vijay-nagar-indore-917222/dineout" target="_blank" class="platform-btn swiggy">
+          <span class="platform-icon">S</span>
+          <span>Swiggy Dineout</span>
+        </a>
+      </div>
+      <div class="reserve-or">
+        <span>or call us directly</span>
+      </div>
+      <a href="tel:+919109044468" class="phone-btn">+91 91090 44468</a>
+    </div>
+  </section>
+
+  <!-- INFO STRIP -->
+  <section class="info-strip" id="contact">
+    <div class="info-card reveal">
+      <div class="info-icon">
+        <img src="https://images.unsplash.com/photo-1524678606370-a47ad25cb82a?w=80&q=80" alt="Location" />
+      </div>
+      <h4>Location</h4>
+      <p>FH-289, Vijay Nagar, Scheme No 54<br/>Indore, Madhya Pradesh 452010</p>
+      <a href="https://maps.google.com/?q=Sencia+Cafe+Vijay+Nagar+Indore" target="_blank" class="info-link">Get Directions</a>
+    </div>
+    <div class="info-card reveal">
+      <div class="info-icon">
+        <img src="https://images.unsplash.com/photo-1495364141860-b0d03eccd065?w=80&q=80" alt="Hours" />
+      </div>
+      <h4>Hours</h4>
+      <p>Open Daily<br/>1:00 PM – 11:30 PM</p>
+      <a href="tel:+919109044468" class="info-link">Call Now</a>
+    </div>
+    <div class="info-card reveal">
+      <div class="info-icon">
+        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=80&q=80" alt="Pricing" />
+      </div>
+      <h4>Pricing</h4>
+      <p>₹200 – ₹400<br/>Per Person</p>
+      <a href="https://www.zomato.com/indore/sencia-dine-in-cafe-vijay-nagar/menu" target="_blank" class="info-link">View Menu</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <span class="logo-text">Sencia</span>
+        <span class="logo-sub">Café & Bakery · Indore</span>
+        <p>Where every bite tells a story.<br/>Pure veg. Pure love.</p>
+      </div>
+      <div class="footer-links">
+        <h5>Quick Links</h5>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#reserve">Reserve</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-social">
+        <h5>Find Us</h5>
+        <a href="https://www.zomato.com/indore/sencia-dine-in-cafe-vijay-nagar" target="_blank">Zomato</a>
+        <a href="https://www.swiggy.com/restaurants/sencia-dine-in-and-cafe-vijay-nagar-indore-917222/dineout" target="_blank">Swiggy</a>
+        <a href="https://www.eazydiner.com/indore/sencia-cafe-vijay-nagar-indore-698684" target="_blank">EazyDiner</a>
+        <a href="tel:+919109044468">+91 91090 44468</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Sencia Dine In, Café & Bakery. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
